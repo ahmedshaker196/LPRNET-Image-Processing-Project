@@ -1,0 +1,9 @@
+LPRNet_Pytorch by sirius-ai, https://github.com/sirius-ai/LPRNet_Pytorch
+From the supplied archive, Apache License 2.0, see LICENSE.
+LPRNet.py is the original network definition. alphabet.py extracts CHARS from data/load_data.py.
+plate.pth holds the provided Final_LPRNet_model.pth parameters re-saved in a modern PyTorch container. No retraining.
+
+PaddleOCR, Copyright PaddlePaddle Authors, Apache License 2.0, see LICENSE.
+https://github.com/PaddlePaddle/PaddleOCR
+pp4.onnx is ch_PP-OCRv4_rec_infer.onnx from rapidocr-onnxruntime 1.4.4, renamed.
+https://pypi.org/project/rapidocr-onnxruntime/1.4.4/
