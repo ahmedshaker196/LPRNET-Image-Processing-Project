@@ -1,0 +1,9 @@
+numpy
+opencv-python
+pandas
+matplotlib
+scikit-image
+PySide6-Essentials
+scipy
+torch>=2.6
+onnxruntime>=1.18
