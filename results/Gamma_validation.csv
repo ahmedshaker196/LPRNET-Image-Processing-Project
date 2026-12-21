@@ -1,0 +1,4 @@
+Method,Parameters,SSIM
+Gamma,[0.8],0.6264294
+Gamma,[0.9],0.641959
+Gamma,[0.97],0.64491063

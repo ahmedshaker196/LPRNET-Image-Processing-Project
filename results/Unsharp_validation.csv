@@ -1,0 +1,4 @@
+Method,Parameters,SSIM
+Unsharp,[0.15],0.6439224
+Unsharp,[0.4],0.6406182
+Unsharp,[0.8],0.63117826
